@@ -1,0 +1,7 @@
+fastapi>=0.100.0
+uvicorn>=0.22.0
+xarray>=2023.0
+cfgrib>=0.9.10
+matplotlib>=3.7
+cartopy>=0.22
+pillow>=10.0
